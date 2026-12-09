@@ -1,4 +1,4 @@
-{% set version = "3.11.0" %}
+{% set version = "4.0.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/gsDesign_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/gsDesign/gsDesign_{{ version }}.tar.gz
-  sha256: 2078052d25a3f39ecb6c7b28c96385e4f2ba7f4ce0ac0932dbfc1912035b126a
+  sha256: 02950e2e301b17f414b16de9b4423b4e27131e1667edbfad40d82b06f59eabb2
 
 build:
   number: 0
