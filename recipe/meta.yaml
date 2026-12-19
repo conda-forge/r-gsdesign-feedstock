@@ -3,7 +3,7 @@
 
 package:
   name: r-gsdesign
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2078052d25a3f39ecb6c7b28c96385e4f2ba7f4ce0ac0932dbfc1912035b126a
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
